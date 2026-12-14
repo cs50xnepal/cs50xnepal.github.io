@@ -96,7 +96,7 @@ button:disabled { cursor: not-allowed; opacity: 0.6; }
   .testimonial-card { background-color: rgb(var(--testimonial-card)); border: 1px solid rgb(var(--ink) / 0.08); box-shadow: 0 16px 40px rgb(var(--ink) / 0.06); }
   .testimonial-arrow { transition: transform 200ms ease, border-color 200ms ease, background-color 200ms ease, color 200ms ease; }
   .testimonial-quote-enter { animation: testimonial-quote-enter 260ms ease-out both; }
-  .container-x { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 2xl:max-w-[1440px] 2xl:px-10; }
 }
 
 @media (hover: hover) and (pointer: fine) {

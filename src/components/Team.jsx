@@ -30,17 +30,17 @@ export default function Team({ page = false }) {
           <ul className="divide-y divide-ink/15 border-y border-ink/15">
             {instructors.map((p) => (
               <li key={p.name}>
-                <Reveal className="group interactive-card glass-surface flex gap-5 rounded-2xl p-4">
-                  <span aria-hidden="true" className="team-avatar flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-crimson/10 font-display text-2xl font-bold tracking-wide text-crimson ring-1 ring-inset ring-crimson/15 sm:h-24 sm:w-24">
+                <Reveal className="group interactive-card glass-surface flex min-w-0 gap-3 rounded-2xl p-3 sm:gap-5 sm:p-4">
+                  <span aria-hidden="true" className="team-avatar flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-crimson/10 font-display text-xl font-bold tracking-wide text-crimson ring-1 ring-inset ring-crimson/15 sm:h-24 sm:w-24 sm:text-2xl">
                     {initials(p.name)}
                   </span>
                   <div className="min-w-0">
-                    <SubHeading className="font-display text-2xl font-bold">{p.name}</SubHeading>
-                    <p className="mt-0.5 text-sm font-semibold text-gold-deep">
+                    <SubHeading className="break-words font-display text-xl font-bold sm:text-2xl">{p.name}</SubHeading>
+                    <p className="mt-0.5 break-words text-sm font-semibold text-gold-deep">
                       {p.role}
                       {p.org ? ` · ${p.org}` : ""}
                     </p>
-                    <p className="mt-2 text-sm leading-relaxed text-ink-mute">{p.bio}</p>
+                    <p className="mt-2 break-words text-sm leading-relaxed text-ink-mute">{p.bio}</p>
                   </div>
                 </Reveal>
               </li>
@@ -53,13 +53,13 @@ export default function Team({ page = false }) {
           <SubHeading className="mt-3 font-display text-3xl font-bold sm:text-4xl">Guiding learners week to week.</SubHeading>
           <ul className="mt-8 grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
             {mentors.map((m) => (
-              <li key={m.name} className="interactive-row flex gap-4 rounded-xl p-2">
+              <li key={m.name} className="interactive-row flex min-w-0 gap-3 rounded-xl p-2 sm:gap-4">
                 <span aria-hidden="true" className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-crimson-fill font-mono text-sm font-bold text-white">
                   {initials(m.name)}
                 </span>
-                <div>
-                  <MentorHeading className="font-bold">{m.name}</MentorHeading>
-                  <p className="text-xs font-semibold text-gold-deep">{m.role}</p>
+                <div className="min-w-0">
+                  <MentorHeading className="break-words font-bold">{m.name}</MentorHeading>
+                  <p className="break-words text-xs font-semibold text-gold-deep">{m.role}</p>
                   <p className="mt-1 text-sm text-ink-mute">{m.bio}</p>
                 </div>
               </li>

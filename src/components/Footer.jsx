@@ -15,8 +15,8 @@ const socials = [
 export default function Footer() {
   return (
     <footer className="border-t border-ink/10 bg-sand text-ink">
-      <div className="container-x grid gap-x-8 gap-y-9 py-12 sm:grid-cols-2 lg:grid-cols-[1.35fr_repeat(4,1fr)]">
-        <div className="glass-surface rounded-2xl p-5">
+      <div className="container-x grid gap-x-8 gap-y-9 py-12 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-[1.35fr_repeat(4,1fr)]">
+        <div className="glass-surface min-w-0 rounded-2xl p-5">
           <div className="group flex items-center gap-2.5">
             <Img src={images.brand.logo} alt="" width={36} height={36} className="transition-transform duration-200 group-hover:scale-105 h-9 w-9" />
             <span className="font-display text-xl font-bold">{site.name}</span>
@@ -56,7 +56,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm">
               {g.items.map((it) => (
                 <li key={it.label}>
-                  <ExtLink href={it.href} className="inline-block text-ink-mute transition-all hover:translate-x-1 hover:text-crimson">
+                  <ExtLink href={it.href} className="inline-block break-words text-ink-mute transition-all hover:translate-x-1 hover:text-crimson">
                     {it.label}
                   </ExtLink>
                 </li>

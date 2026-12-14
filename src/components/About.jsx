@@ -13,7 +13,7 @@ export default function About({ page = false }) {
   return (
     <>
       <section id="about" className="bg-sand py-16 sm:py-20">
-        <div className="container-x grid items-center gap-10 lg:grid-cols-2">
+        <div className="container-x grid min-w-0 items-center gap-10 lg:grid-cols-2">
           <Reveal className="duck-stage group interactive-card glass-surface relative rounded-3xl p-2 sm:p-3">
             <Img
               src={images.hero.about}
@@ -23,7 +23,7 @@ export default function About({ page = false }) {
               className="duck-float relative z-10 w-full rounded-3xl"
             />
           </Reveal>
-          <div>
+          <div className="min-w-0">
             <Reveal>
               <p className="eyebrow text-crimson">About us</p>
               <MainHeading className="mt-4 font-display text-4xl font-bold leading-tight sm:text-5xl">{course.aboutHeading}</MainHeading>

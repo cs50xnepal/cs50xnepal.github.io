@@ -58,10 +58,10 @@ export default function Navbar() {
       >
         Skip to content
       </button>
-      <nav className="container-x flex h-16 items-center justify-between" aria-label="Main">
-        <Link href="/" className="group flex items-center gap-2.5" onClick={() => setOpen(false)}>
-          <Img src={images.brand.logo} alt="" width={32} height={32} className="transition-transform duration-200 group-hover:scale-105 h-8 w-8" />
-          <span className="font-display text-lg font-bold tracking-tight">{site.name}</span>
+      <nav className="container-x flex h-16 items-center justify-between gap-1" aria-label="Main">
+        <Link href="/" className="group flex min-w-0 shrink items-center gap-2 sm:gap-2.5" onClick={() => setOpen(false)}>
+          <Img src={images.brand.logo} alt="" width={32} height={32} className="h-8 w-8 shrink-0 transition-transform duration-200 group-hover:scale-105" />
+          <span className="max-w-[5rem] truncate font-display text-sm font-bold tracking-tight sm:max-w-none sm:text-lg">{site.name}</span>
         </Link>
 
         <ul className="hidden items-center gap-7 lg:flex">
@@ -78,7 +78,7 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-1 sm:gap-2">
           <button
             type="button"
             onClick={toggleTheme}
