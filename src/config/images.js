@@ -1,10 +1,12 @@
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export const images = {
   brand: {
-    logo: "/images/brand/logo-mark.svg", // used in the site header and footer
+    logo: `${basePath}/images/brand/logo-mark.svg`, // used in the site header and footer
   },
   hero: {
-    main: "/images/hero/cs50-nepal-hero.png",
-    about: "/images/hero/cs50-duck.png",
+    main: `${basePath}/images/hero/cs50-nepal-hero.png`,
+    about: `${basePath}/images/hero/cs50-duck.png`,
   },
-  og: "/images/og/og-cover.png",
+  og: `${basePath}/images/og/og-cover.png`,
 };

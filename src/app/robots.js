@@ -1,5 +1,6 @@
 import { site } from "@/data/links";
 
 export default function robots() {
-  return { rules: { userAgent: "*", allow: "/" }, sitemap: `${site.url}/sitemap.xml` };
+  const baseUrl = site.url.replace(/\/+$/, "");
+  return { rules: { userAgent: "*", allow: "/" }, sitemap: `${baseUrl}/sitemap.xml` };
 }

@@ -10,7 +10,7 @@ export const metadata = {
   metadataBase: new URL(site.url),
   title: { default: `${site.name} | ${site.course}`, template: `%s | ${site.name}` },
   description: site.description,
-  keywords: ["CS50", "CS50 AI", "CS50x Nepal", "IOE Purwanchal Campus", "artificial intelligence", "Python", "Nepal"],
+  keywords: ["CS50", "CS50x", "computer science", "programming", "IOE Purwanchal Campus", "Nepal"],
   openGraph: {
     title: `${site.name} | ${site.course}`,
     description: site.description,

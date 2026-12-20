@@ -11,7 +11,7 @@ export default function Course({ page = false }) {
         <Reveal>
           <p className="eyebrow text-crimson">What you will learn</p>
           <MainHeading className="mt-4 max-w-2xl font-display text-4xl font-bold leading-tight sm:text-5xl">
-            Practical skills and theory in AI, machine learning and data science.
+            Build a foundation in programming, algorithms, and computer science.
           </MainHeading>
         </Reveal>
         <ol className="mt-10 grid border-t border-ink/15 sm:grid-cols-2 lg:grid-cols-3">

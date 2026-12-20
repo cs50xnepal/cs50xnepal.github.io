@@ -1,36 +1,51 @@
-// The official FAQ has 13 questions, but the answers were not readable from the public page.
-// Only questions answerable from verified site content are included below.
-// Paste the remaining official answers here (same shape) and they will appear automatically.
 import { links } from "./links";
 
 export const faqs = [
   {
-    q: "What is CS50 AI?",
-    a: "CS50 AI is a specialized adaptation of Harvard University's CS50 Introduction to Artificial Intelligence with Python, designed to introduce students to the fundamentals of AI. It covers machine learning, neural networks, natural language processing and search algorithms through hands-on projects.",
+    q: "When and where is CS50x Nepal held?",
+    a: "This is a four-week, in-person course at IOE Purwanchal Campus. Check the enrollment page and CS50x Nepal's social channels for dates and venue updates.",
+    cta: { label: "Check enrollment updates", href: links.enroll },
   },
   {
-    q: "How do I enroll in CS50 AI?",
-    a: "Registration for this edition has closed. Check the enrollment page for the latest status and links to future course announcements.",
+    q: "Is CS50x Nepal suitable for beginners?",
+    a: "Yes. No prior programming experience is required. Curiosity, regular practice, and access to a laptop will help you get the most out of the course.",
+  },
+  {
+    q: "How do I enroll in CS50x Nepal?",
+    a: "Registration is open. Submit the enrollment form on the enrollment page to apply.",
     cta: { label: "Go to enrollment", href: links.enroll },
   },
   {
-    q: "Where can I see what is taught each week?",
-    a: "The five-week syllabus includes weekly topics and practical sessions, from Python and data foundations to applied machine learning projects.",
+    q: "What topics and programming languages are covered?",
+    a: "The local syllabus moves from computational thinking and C to memory, data structures, Python, SQL, and web development with HTML, CSS, JavaScript, and Flask.",
     cta: { label: "Open the full syllabus", href: links.syllabus },
   },
   {
-    q: "Can I get a certificate from Harvard?",
-    a: "Certification is handled by Harvard CS50. Details are on the official CS50 certificate page.",
-    cta: { label: "CS50 certification", href: links.certificate },
+    q: "How much time should I set aside each week?",
+    a: "The course has two to three in-person sessions per week, each about 1.5 hours long. Plan additional time between sessions to practise and work on course activities.",
   },
   {
-    q: "Is there a code of conduct?",
-    a: "Yes. Everyone taking part is expected to follow the CS50x Nepal Code of Conduct.",
+    q: "Are there assignments or exams?",
+    a: "The course includes practical programming activities and a final project. Any assessment or submission details for an edition will be shared with enrolled learners.",
+  },
+  {
+    q: "Can I get a Harvard certificate by taking CS50x Nepal?",
+    a: "CS50x Nepal is a local course inspired by Harvard's CS50x; participation here does not itself grant a Harvard certificate. Harvard certificate requirements are listed on its official CS50x page.",
+    cta: { label: "CS50x certificate information", href: links.certificate },
+  },
+  {
+    q: "What computer or software do I need?",
+    a: "Bring a laptop that can connect to the internet. The course introduces the programming tools you need, including Harvard's browser-based CS50 Codespace.",
+    cta: { label: "Open CS50 Codespace", href: "https://cs50.dev/" },
+  },
+  {
+    q: "Can I take the local course at my own pace?",
+    a: "The local course follows a scheduled, in-person timetable, so learners should plan to attend sessions and keep up with the weekly activities. Harvard's online CS50x is a separate course with its own schedule and requirements.",
+    cta: { label: "Visit Harvard CS50x", href: links.harvardCourse },
+  },
+  {
+    q: "Where can I find the course rules?",
+    a: "Everyone taking part in CS50x Nepal is expected to follow the course Code of Conduct.",
     cta: { label: "Read the Code of Conduct", href: links.codeOfConduct },
-  },
-  {
-    q: "Is there a previous edition of CS50x Nepal?",
-    a: "Yes. The previous edition of CS50x Nepal has its own site.",
-    cta: { label: "Visit the previous edition", href: links.previousEdition },
   },
 ];

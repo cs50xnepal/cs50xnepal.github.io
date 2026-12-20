@@ -1,9 +1,9 @@
-// Course copy and syllabus for CS50xNepal: Introduction to Computer Science.
+// Course copy and syllabus for CS50x Nepal: Introduction to Computer Science.
 export const course = {
-  title: "CS50xNepal: Introduction to Computer Science",
+  title: "CS50x Nepal: Introduction to Computer Science",
   intro:
     "A local adaptation inspired by Harvard University's CS50x: Introduction to Computer Science.",
-  aboutHeading: "A five-week introduction to computer science.",
+  aboutHeading: "A four-week introduction to computer science.",
   aboutBody:
     "The course introduces students to the intellectual ideas behind computer science, helping them understand technology and explore further topics.",
 };
@@ -18,7 +18,7 @@ export const outcomes = [
 ];
 
 export const courseInfo = {
-  duration: "5 Weeks",
+  duration: "4 Weeks",
   frequency: "2–3 Days per Week",
   sessionLength: "1.5 Hours per Session",
   mode: "Physical In-Person Classes",
@@ -26,7 +26,7 @@ export const courseInfo = {
 };
 
 export const courseDescription =
-  "This course is a local adaptation inspired by Harvard University's CS50x: Introduction to Computer Science. The course aims to introduce students to the intellectual ideas behind Computer Science, helping them better understand technologies and explore other topics.";
+  "This four-week local course is inspired by Harvard University's CS50x: Introduction to Computer Science. It introduces the ideas behind computer science through programming, algorithms, data, and web development.";
 
 export const prerequisites = "None. Students with no prior programming experience are welcome.";
 export const recommendedBackground = [
@@ -52,7 +52,7 @@ export const learningOutcomes = [
 ];
 
 export const courseCalendar = [
-  { week: "Workshop", title: "Git and GitHub Workshop", type: "O/P" },
+  { week: "Workshop", title: "Git and GitHub Workshop", type: "P" },
   { week: "Orientation", title: "Orientation & Introduction to CS50", type: "—" },
   { week: "Week 1", title: "Scratch and Introduction to C Programming", type: "P", session: "Session 1" },
   { week: "Week 1", title: "Review of C + Arrays and Strings", type: "P", session: "Session 2" },
@@ -62,7 +62,7 @@ export const courseCalendar = [
   { week: "Week 3", title: "SQL and Databases", type: "P", session: "Session 6" },
   { week: "Week 4", title: "HTML, CSS and JavaScript", type: "P", session: "Session 7" },
   { week: "Week 4", title: "Flask and Web Applications", type: "P", session: "Session 8" },
-  { week: "Week 5", title: "Project Workshop, Showcase and End of Session", type: "P" },
+  { week: "Week 4", title: "Final project workshop, showcase and course wrap-up", type: "P", session: "Session 9" },
 ];
 
 export const syllabus = [
@@ -126,7 +126,7 @@ export const syllabus = [
   {
     week: 4,
     title: "Web Programming",
-    summary: "Create interactive web pages and understand the foundations of web applications.",
+    summary: "Create interactive web pages, explore web applications, and bring your learning together in a project.",
     days: [
       {
         title: "HTML, CSS and JavaScript",
@@ -140,18 +140,11 @@ export const syllabus = [
         topics: ["Client-Server Architecture", "Routing", "Templates", "Dynamic Content"],
         activities: ["Student Directory System"],
       },
-    ],
-  },
-  {
-    week: 5,
-    title: "Project Workshop",
-    summary: "Bring concepts together, complete a project and showcase what you have learned.",
-    days: [
       {
-        title: "Project Workshop, Showcase and End of Session",
+        title: "Final Project Workshop and Showcase",
         session: "Session 9",
         topics: ["Project Planning", "Implementation", "Review and Debugging", "Final Presentation"],
-        activities: ["Build a Final Project", "Project Showcase"],
+        activities: ["Build and present a final project"],
       },
     ],
   },

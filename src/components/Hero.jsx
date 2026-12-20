@@ -5,15 +5,11 @@ import Reveal from "./Reveal";
 import { images } from "@/config/images";
 import { links, site } from "@/data/links";
 import { syllabus } from "@/data/courses";
-import { instructors } from "@/data/instructors";
-import { mentors, guestSpeakers } from "@/data/mentors";
-
-const team = instructors.length + mentors.length + guestSpeakers.length;
 
 export default function Hero() {
   const stats = [
-    { value: String(syllabus.length), label: "weeks, from Python to a team project" },
-    { value: String(team), label: "instructors, mentors and guest speakers" },
+    { value: String(syllabus.length), label: "weeks of computer science and programming" },
+    { value: "C → Web", label: "from core programming to web applications" },
     { value: "IOE", label: "Purwanchal Campus" },
   ];
   return (
@@ -35,14 +31,14 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={0.16}>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-mute sm:mt-6 sm:text-lg">
-              Dive into the fundamentals of artificial intelligence through the renowned CS50 curriculum, now adapted for
-              students in Nepal and guided by instructors from Purwanchal Campus.
+              Explore how computer science works through programming, algorithms, and hands-on projects with CS50x Nepal
+              at IOE Purwanchal Campus.
             </p>
           </Reveal>
           <Reveal delay={0.24}>
             <div className="mt-6 flex flex-col items-stretch gap-3 sm:mt-7 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
               <ExtLink href={links.enroll} className="btn-gold w-full sm:w-auto">
-                Enrollment status <ArrowUpRight size={16} aria-hidden="true" />
+                Apply now <ArrowUpRight size={16} aria-hidden="true" />
               </ExtLink>
               <ExtLink href={links.syllabus} className="btn-ghost w-full sm:w-auto">
                 See the syllabus <ArrowDown size={16} aria-hidden="true" />

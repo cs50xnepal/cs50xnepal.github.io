@@ -15,18 +15,18 @@ const socials = [
 export default function Footer() {
   return (
     <footer className="border-t border-ink/10 bg-sand text-ink">
-      <div className="container-x grid gap-x-8 gap-y-9 py-12 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-[1.35fr_repeat(4,1fr)]">
+      <div className="container-x grid gap-x-8 gap-y-9 py-12 sm:grid-cols-2 lg:grid-cols-[1.35fr_repeat(4,minmax(0,1fr))]">
         <div className="glass-surface min-w-0 rounded-2xl p-5">
           <div className="group flex items-center gap-2.5">
             <Img src={images.brand.logo} alt="" width={36} height={36} className="transition-transform duration-200 group-hover:scale-105 h-9 w-9" />
             <span className="font-display text-xl font-bold">{site.name}</span>
           </div>
-          <p className="eyebrow mt-4 text-crimson">Learn AI. Build what matters.</p>
+          <p className="eyebrow mt-4 text-crimson">Learn computer science. Build what matters.</p>
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-ink-mute">
-            Explore artificial intelligence through the CS50 curriculum, adapted for learners in Nepal at IOE Purwanchal Campus.
+            Explore computer science and programming through CS50x Nepal at IOE Purwanchal Campus.
           </p>
           <ExtLink href={links.enroll} className="btn-gold mt-4 !px-5 !py-2.5">
-            Enrollment status <ArrowUpRight size={16} aria-hidden="true" />
+            Apply now <ArrowUpRight size={16} aria-hidden="true" />
           </ExtLink>
           <ul className="mt-5 flex gap-3">
             {socials.map(({ label, href, Icon }) => (

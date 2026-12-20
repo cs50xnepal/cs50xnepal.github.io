@@ -20,7 +20,7 @@ export default function Faq({ page = false }) {
             Frequently asked questions.
           </MainHeading>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-mute sm:text-lg">
-            Details about the course, weekly topics, enrollment, and certificates.
+            New to CS50x Nepal? Find details about the schedule, course topics, enrollment, and what to bring.
           </p>
         </header>
 

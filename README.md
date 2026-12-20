@@ -6,7 +6,7 @@ The CS50x Nepal website shares information about the program, its curriculum, an
 
 - Home page with an introduction to the program
 - About, course, and full syllabus pages
-- Instructor, mentor, and guest speaker profiles
+- Instructor information
 - Learner stories and frequently asked questions
 - Enrollment information and code of conduct
 - Responsive layout with light and dark themes
@@ -20,12 +20,13 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser. To create and run a production build:
+Open [http://localhost:3000](http://localhost:3000) in your browser. To create the static production site:
 
 ```bash
 npm run build
-npm start
 ```
+
+The exported site is written to `out/`.
 
 ## Content and assets
 
@@ -35,4 +36,6 @@ The site uses Next.js, React, and Tailwind CSS. Its pages and shared layout are 
 
 ## Deployment
 
-Deploy to a Node.js hosting provider. Set `NEXT_PUBLIC_SITE_URL` to the public site address so sitemap and social sharing metadata use the correct domain.
+Vercel keeps its standard Next.js build and deployment. The GitHub Pages settings are enabled only in the Pages workflow, so they do not set a base path or static export mode for Vercel.
+
+The workflow in `.github/workflows/deploy.yml` builds and publishes the static site to GitHub Pages whenever `main` is updated. In the repository, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The workflow configures the project URL and repository path for `nitikrauniyar1.github.io/cs50x-nepal`. If the repository or Pages domain changes, update `NEXT_PUBLIC_BASE_PATH` and `NEXT_PUBLIC_SITE_URL` in the workflow.

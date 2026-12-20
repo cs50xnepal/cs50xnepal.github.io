@@ -17,7 +17,7 @@ export default function About({ page = false }) {
           <Reveal className="duck-stage group interactive-card glass-surface relative rounded-3xl p-2 sm:p-3">
             <Img
               src={images.hero.about}
-              alt="CS50 golden duck wearing a virtual reality headset"
+              alt="CS50 golden duck exploring computer science with a virtual reality headset"
               width={524}
               height={484}
               className="duck-float relative z-10 w-full rounded-3xl"
@@ -29,11 +29,11 @@ export default function About({ page = false }) {
               <MainHeading className="mt-4 font-display text-4xl font-bold leading-tight sm:text-5xl">{course.aboutHeading}</MainHeading>
             </Reveal>
             <Reveal delay={0.1}>
-              <SubHeading className="mt-6 font-display text-2xl text-gold-deep">What is CS50 AI?</SubHeading>
+              <SubHeading className="mt-6 font-display text-2xl text-gold-deep">What is CS50x?</SubHeading>
               <p className="mt-3 leading-relaxed text-ink-mute">{course.intro}</p>
               <p className="mt-4 leading-relaxed text-ink-mute">{course.aboutBody}</p>
               <ExtLink href={links.harvardCourse} className="mt-6 inline-flex items-center gap-1.5 font-semibold text-crimson underline-offset-4 hover:underline">
-                Harvard CS50 AI course page <ArrowUpRight size={16} aria-hidden="true" />
+                Harvard CS50x course page <ArrowUpRight size={16} aria-hidden="true" />
               </ExtLink>
             </Reveal>
           </div>

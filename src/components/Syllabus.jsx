@@ -33,7 +33,7 @@ export default function Syllabus() {
         <motion.div variants={stagger} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.25 }} className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <motion.p variants={reveal} className="eyebrow text-crimson">Syllabus</motion.p>
-            <motion.h2 variants={reveal} className="mt-4 font-display text-4xl font-bold sm:text-5xl">Five weeks, one clear path.</motion.h2>
+            <motion.h2 variants={reveal} className="mt-4 font-display text-4xl font-bold sm:text-5xl">Four weeks, one clear path.</motion.h2>
             <motion.p variants={reveal} className="mt-4 max-w-2xl text-ink-mute">A local introduction to computer science, from Scratch and C to databases and web applications.</motion.p>
           </div>
           <motion.div variants={reveal} whileHover={reduceMotion ? undefined : { y: -2 }} whileTap={reduceMotion ? undefined : { scale: 0.98 }}>
