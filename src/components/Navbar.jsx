@@ -106,7 +106,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <div id="mobile-menu" className="glass-surface h-[calc(100vh-4rem)] supports-[height:100dvh]:h-[calc(100dvh-4rem)] overflow-y-auto lg:hidden">
+        <div id="mobile-menu" className="mobile-menu-panel glass-surface h-[calc(100vh-4rem)] supports-[height:100dvh]:h-[calc(100dvh-4rem)] overflow-y-auto lg:hidden">
           <ul className="container-x flex flex-col py-6">
             {navItems.map((item) => (
               <li key={item.href} className="border-b border-ink/10">
@@ -114,7 +114,7 @@ export default function Navbar() {
                   href={item.href}
                   onClick={() => setOpen(false)}
                   aria-current={pathname === item.href ? "page" : undefined}
-                  className="nav-link block py-4 font-display text-3xl font-bold transition-colors hover:text-crimson"
+                  className="mobile-menu-link nav-link block py-4 font-display text-3xl font-bold hover:text-crimson"
                 >
                   {item.label}
                 </Link>

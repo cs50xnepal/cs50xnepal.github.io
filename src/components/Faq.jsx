@@ -5,6 +5,7 @@ import { ArrowRight, ArrowUpRight, Plus } from "lucide-react";
 import ExtLink from "./ExtLink";
 import { faqs } from "@/data/faqs";
 import { links } from "@/data/links";
+import Reveal from "./Reveal";
 
 export default function Faq({ page = false }) {
   const MainHeading = page ? "h1" : "h2";
@@ -29,11 +30,8 @@ export default function Faq({ page = false }) {
             const isOpen = open === index;
 
             return (
-              <article
-                key={faq.q}
-                data-open={isOpen}
-                className="faq-item border-b border-ink/10 last:border-b-0"
-              >
+              <Reveal key={faq.q} delay={index * 0.035}>
+              <article data-open={isOpen} className="faq-item border-b border-ink/10 last:border-b-0">
                 <QuestionHeading className="m-0">
                   <button
                     type="button"
@@ -82,6 +80,7 @@ export default function Faq({ page = false }) {
                   </div>
                 </div>
               </article>
+              </Reveal>
             );
           })}
         </div>

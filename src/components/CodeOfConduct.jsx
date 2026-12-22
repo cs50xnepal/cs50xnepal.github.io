@@ -1,3 +1,5 @@
+import Reveal from "./Reveal";
+
 const principles = [
   {
     title: "Treat people with respect",
@@ -30,13 +32,15 @@ export default function CodeOfConduct() {
         </header>
         <div className="divide-y divide-ink/10 border-y border-ink/10">
           {principles.map((principle, index) => (
-            <article key={principle.title} className="interactive-card glass-surface mb-3 grid gap-2 rounded-2xl px-5 py-5 sm:grid-cols-[3rem_1fr] sm:gap-5">
+            <Reveal key={principle.title} delay={index * 0.04}>
+            <article className="interactive-card glass-surface mb-3 grid gap-2 rounded-2xl px-5 py-5 sm:grid-cols-[3rem_1fr] sm:gap-5">
               <span className="font-mono text-sm text-gold-deep">{String(index + 1).padStart(2, "0")}</span>
               <div>
                 <h2 className="font-display text-xl font-bold">{principle.title}</h2>
                 <p className="mt-2 leading-relaxed text-ink-mute">{principle.body}</p>
               </div>
             </article>
+            </Reveal>
           ))}
         </div>
         <p className="mt-8 text-sm leading-relaxed text-ink-mute">

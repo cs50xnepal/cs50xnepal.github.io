@@ -27,7 +27,7 @@ export default function Team({ page = false }) {
           <ul className="divide-y divide-ink/15 border-y border-ink/15">
             {instructors.map((instructor) => (
               <li key={instructor.id}>
-                <Reveal className="group interactive-card glass-surface flex min-w-0 gap-3 rounded-2xl p-3 sm:gap-5 sm:p-4">
+                <Reveal delay={instructor.id * 0.045} className="group interactive-card glass-surface flex min-w-0 gap-3 rounded-2xl p-3 sm:gap-5 sm:p-4">
                   <span aria-hidden="true" className="team-avatar flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-crimson/10 font-display text-xl font-bold tracking-wide text-crimson ring-1 ring-inset ring-crimson/15 sm:h-24 sm:w-24 sm:text-2xl">
                     XYZ
                   </span>
