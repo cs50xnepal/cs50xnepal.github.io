@@ -4,12 +4,12 @@ export const site = {
   course: "CS50x: Introduction to Computer Science",
   tagline: "The golden duck has returned.",
   description:
-    "Learn computer science and programming through CS50x Nepal, a local four-week introduction at IOE Purwanchal Campus.",
+    "Explore computer science and programming through CS50x Nepal, a four-week course at IOE Purwanchal Campus, developed by Nitik Rauniyar.",
   url:
     process.env.NEXT_PUBLIC_SITE_URL ||
     (process.env.VERCEL_PROJECT_PRODUCTION_URL
       ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-      : "https://cs50x-nepal.vercel.app"),
+      : "https://nitikrauniyar1.github.io/cs50x-nepal"),
 };
 
 export const links = {

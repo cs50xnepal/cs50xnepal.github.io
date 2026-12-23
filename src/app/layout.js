@@ -8,9 +8,14 @@ import Script from "next/script";
 
 export const metadata = {
   metadataBase: new URL(site.url),
+  alternates: { canonical: "/" },
   title: { default: `${site.name} | ${site.course}`, template: `%s | ${site.name}` },
   description: site.description,
-  keywords: ["CS50", "CS50x", "computer science", "programming", "IOE Purwanchal Campus", "Nepal"],
+  keywords: ["CS50x Nepal", "CS50 Nepal", "computer science course Nepal", "programming course Nepal", "IOE Purwanchal Campus", "Nitik Rauniyar", "website developer Nepal"],
+  authors: [{ name: "Nitik Rauniyar", url: "https://nitikrauniyar.com.np/" }],
+  creator: "Nitik Rauniyar",
+  publisher: site.name,
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   openGraph: {
     title: `${site.name} | ${site.course}`,
     description: site.description,
@@ -24,9 +29,40 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        "@id": `${site.url.replace(/\/$/, "")}/#organization`,
+        name: site.name,
+        url: site.url,
+        description: site.description,
+        location: { "@type": "Place", name: "IOE Purwanchal Campus, Nepal" },
+      },
+      {
+        "@type": "Person",
+        "@id": "https://nitikrauniyar.com.np/#person",
+        name: "Nitik Rauniyar",
+        url: "https://nitikrauniyar.com.np/",
+        jobTitle: "Website Developer",
+        sameAs: ["https://nitikrauniyar.com.np/"],
+        affiliation: { "@id": `${site.url.replace(/\/$/, "")}/#organization` },
+      },
+      {
+        "@type": "Course",
+        name: site.course,
+        description: site.description,
+        url: site.url,
+        provider: { "@id": `${site.url.replace(/\/$/, "")}/#organization` },
+      },
+    ],
+  };
+
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
         <Script
           id="theme-init"
           strategy="beforeInteractive"
